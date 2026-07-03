@@ -1,0 +1,4 @@
+source_file,line_number,year,month,location_name,kpi_id,kpi_code,AC,BU,LY,AC_raw,BU_raw,LY_raw,period_id
+PLANNING_EXPORT_202601.csv,176,2026,1,location05,101,KPI-01,,95.0,94.0,N/A,"95,0","94,0",25
+PLANNING_EXPORT_202601.csv,177,2026,2,location06,102,KPI-02,,12.0,13.0,-,"12,0","13,0",26
+PLANNING_EXPORT_202601.csv,178,2026,3,location08,103,KPI-03,,90.0,89.0,#REF!,"90,0","89,0",27

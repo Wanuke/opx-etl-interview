@@ -1,0 +1,17 @@
+location_id,location_name,location_id_src,scope,location_type,valid_flag
+1,location01,9001,Unit HQ,Operations,1
+2,location02,9002,Unit HQ,Operations,1
+3,location03,9003,Unit HQ,Operations,1
+4,location04,9004,Unit HQ,Operations,1
+5,location05,9005,Unit HQ,Operations,1
+6,location06,9006,Unit HQ,Operations,1
+7,location07,9007,Unit HQ,Operations,1
+8,location08,9008,Unit HQ,Operations,1
+9,location09,9009,Unit HQ,Operations,1
+10,location10,9010,Unit HQ,Operations,1
+11,location11,9011,Unit HQ,Operations,1
+12,location12,9012,Unit HQ,Operations,1
+13,location13,9013,Unit HQ,Operations,1
+14,location14,9014,Unit HQ,Operations,1
+99,location_old,9099,Unit HQ,Operations,0
+15,location15,9015,Unit HQ,Operations,1

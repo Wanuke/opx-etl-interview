@@ -1,0 +1,4 @@
+source_file,line_number,year,month,location_name,kpi_id,kpi_code,AC,BU,LY,AC_raw,BU_raw,LY_raw,period_id
+PLANNING_EXPORT_202601.csv,173,2026,1,location01,8888,ZZ-8888,1.0,1.0,1.0,"1,0","1,0","1,0",25
+PLANNING_EXPORT_202601.csv,174,2026,2,location02,9999,ZZ-9999,2.0,2.0,2.0,"2,0","2,0","2,0",26
+PLANNING_EXPORT_202601.csv,175,2026,1,location07,8888,ZZ-8888,3.0,3.0,3.0,"3,0","3,0","3,0",25

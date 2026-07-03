@@ -1,0 +1,5 @@
+source_file,line_number,year,month,location_name,kpi_id,kpi_code,AC,BU,LY,AC_raw,BU_raw,LY_raw,period_id,kpi_rule
+PLANNING_EXPORT_202601.csv,169,2026,1,ghost_site_a,101,KPI-01,95.0,96.0,94.0,"95,0","96,0","94,0",25,2
+PLANNING_EXPORT_202601.csv,170,2026,2,ghost_site_b,102,KPI-02,13.0,13.0,14.0,"13,0","13,0","14,0",26,1
+PLANNING_EXPORT_202601.csv,171,2026,1,ghost_site_c,103,KPI-03,90.0,91.0,89.0,"90,0","91,0","89,0",25,2
+PLANNING_EXPORT_202601.csv,172,2026,3,ghost_site_d,104,KPI-04,17.0,18.0,18.5,"17,0","18,0","18,5",27,1

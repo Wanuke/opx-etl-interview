@@ -1,0 +1,13 @@
+kpi_id,kpi_code,kpi_name,program,kpi_rule
+101,KPI-01,Service Level,Scorecard,2
+102,KPI-02,Cost per Unit,Scorecard,1
+103,KPI-03,On-Time In-Full,Scorecard,2
+104,KPI-04,Inventory Days,Scorecard,1
+105,KPI-05,On-Time Dispatch,Scorecard,2
+106,KPI-06,Defect Rate,Scorecard,1
+107,KPI-07,Asset Utilization,Scorecard,2
+108,KPI-08,Cost per Trip,Scorecard,1
+9001,SPK-01,Special KPI A,Scorecard,2
+9002,SPK-02,Special KPI B,Scorecard,2
+9003,SPK-03,Special KPI C,Scorecard,2
+210,KPI-X1,Outsourced Volume,Alpha,2
